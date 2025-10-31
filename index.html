@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drive Burguer 🍔</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>🍔 Drive Burguer</h1>
+    <p>O melhor sabor da cidade, entregue na sua casa!</p>
+  </header>
+
+  <main class="menu">
+    <h2>Nosso Cardápio</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" alt="Hambúrguer Clássico">
+        <h3>Hambúrguer Clássico</h3>
+        <p>Carne bovina, queijo, alface e tomate</p>
+        <span>20€</span>
+        <button onclick="addToCart('Hambúrguer Clássico', 20)">Adicionar</button>
+      </div>
+      <div class="card">
+        <img src="https://tornadoughalli.com/wp-content/uploads/2023/06/THE-BEST-CHEESEBURGER-RECIPE-FINALS-3-1.jpg" alt="Cheeseburger">
+        <h3>Cheeseburger</h3>
+        <p>Carne bovina, cheddar e cebola caramelizada</p>
+        <span>25€</span>
+        <button onclick="addToCart('Cheeseburger', 25)">Adicionar</button>
+      </div>
+      <div class="card">
+        <img src="https://www.foodandwine.com/thmb/pwFie7NRkq4SXMDJU6QKnUKlaoI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Ultimate-Veggie-Burgers-FT-Recipe-0821-5d7532c53a924a7298d2175cf1d4219f.jpg" alt="Veggie Burger">
+        <h3>Veggie Burger</h3>
+        <p>Grão-de-bico, alface, tomate e maionese vegana</p>
+        <span>22€</span>
+        <button onclick="addToCart('Veggie Burger', 22)">Adicionar</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="cart" id="cart">
+    <h3>🛒 Seu Carrinho</h3>
+    <ul id="cart-items"></ul>
+    <p>Total: € <span id="cart-total">0</span></p>
+    <button id="finalizar">Ir para o Checkout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
